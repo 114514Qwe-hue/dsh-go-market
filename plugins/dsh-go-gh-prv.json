@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-gh-prv",
+  "version": "0.3.7",
+  "title": {
+    "zh": "GitHub-prv",
+    "en": "GitHub-prv"
+  },
+  "summary": {
+    "zh": "GitHub提速、个人仓库，DSH Go自动更新、引擎重启",
+    "en": "GitHub acceleration, personal repositories, automatic DSH Go updates, and engine restart."
+  },
+  "category": "tools",
+  "tags": [
+    "dev",
+    "android"
+  ],
+  "keywords": [
+    "GitHub",
+    "gh-prv",
+    "仓库下载",
+    "更新加速",
+    "APK",
+    "release"
+  ],
+  "homepage": "https://github.com/wang20181101/dsh-go-gh-prv"
+}
